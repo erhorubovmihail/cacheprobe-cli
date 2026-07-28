@@ -1,0 +1,16 @@
+{
+  "name": "cacheprobe-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Probe HTTP cache headers for a URL list and stream JSONL results.",
+  "author": "Pablo Navarro",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "probe": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
